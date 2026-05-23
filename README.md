@@ -1,6 +1,12 @@
 # Game-Design-and-Toxicity-Analysis-Scripts
 
-This repository contains the analysis scripts used in the manuscript.  It includes code for data preprocessing, data cleaning, hyperparameter tuning, and topic modelling. These is included as supplementary material for the paper "Game Design and Toxicity: A Topic Modelling Study of Player Reports on Reddit". Raw data are not included due to ethical restrictions. Custom stopwords and preprocessing decisions are fully documented in the manuscript. Threshold values and model parameters are explicitly defined within the code.
+This repository contains the analysis scripts used in the manuscript "Game Design and Toxicity: A Topic Modelling Study of Player Reports on Reddit".
+
+It includes code for data preprocessing, data cleaning, hyperparameter tuning, and topic modelling. These materials are provided as supplementary resources to the manuscript.
+
+Raw data are not included due to ethical restrictions. Custom stopwords and preprocessing decisions are fully documented in the manuscript. Threshold values and model parameters are explicitly defined within the code.
+
+To support reproducibility, the analysis pipeline should be run in the following steps:
 
 1. Data Preprocessing
    - Loading and initial preparation of the raw corpus
